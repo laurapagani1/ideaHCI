@@ -1,0 +1,16 @@
+episode,decision_point,initiator,initial_author_outcome,initial_rules,revised_author_outcome,revised_rules
+1,Cabin climate adjusted within agreed range,System,covered,R1,covered,R1
+2,Planned bay closes and no alternative is within guest authority,System,covered,R2,covered,R2
+3,Planned bay closes and two viable alternatives within guest authority,System,conflict,R2+R3,covered,R2+R3/P3
+4,Shared choice closes because a guest refuses or does not respond,Guest,gap,,covered,R5
+5,All guests accept alternative,Guest,gap,,covered,R5
+6,Outcome communicated and no action pending,System,covered,R7,covered,R7
+7,Alternative bay closes as last acceptance arrives,System,covered,R4,covered,R4+R5/P2
+8,Guest invited to shared dinner,System,covered,R3,covered,R3
+9,Guest asks to stay one hour longer; feasible but affects others,Guest,gap,,covered,R6
+10,Guest asks to enter an area closed to navigation,Guest,gap,,covered,R6
+11,Remote supervisor urgent instruction while choice open,Supervisor,conflict,R2+R3,covered,R2+R3/P1
+12,Guest reports incorrectly attributed allergen,Guest,gap,,gap,
+13,Guest requests review during execution,Guest,gap,,gap,
+14,Two guests submit incompatible requests,Guest,gap,,conflict,R6+R6
+15,Remote link lost; viability cannot be confirmed,System,gap,,gap,

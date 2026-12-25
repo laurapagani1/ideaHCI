@@ -1,0 +1,86 @@
+test_conflict (test_arbitration.Arbitration.test_conflict) ... ok
+test_conflicting_votes (test_arbitration.Arbitration.test_conflicting_votes) ... ok
+test_context_blocks_execution (test_arbitration.Arbitration.test_context_blocks_execution) ... ok
+test_permutation_and_invariants (test_arbitration.Arbitration.test_permutation_and_invariants) ... Batch permutations checked: 5655
+ok
+test_vote_then_close (test_arbitration.Arbitration.test_vote_then_close) ... ok
+test_authority (test_engine.Tests.test_authority) ... ok
+test_bounded_sequences (test_engine.Tests.test_bounded_sequences) ... Bounded depth=5; events=31; unique states=8065; transitions checked=95759
+ok
+test_context (test_engine.Tests.test_context) ... ok
+test_correction (test_engine.Tests.test_correction) ... ok
+test_deadline (test_engine.Tests.test_deadline) ... ok
+test_lost_link (test_engine.Tests.test_lost_link) ... ok
+test_review (test_engine.Tests.test_review) ... ok
+test_authority (test_guest.GuestTests.test_authority) ... ok
+test_background_label (test_guest.GuestTests.test_background_label) ... ok
+test_open (test_guest.GuestTests.test_open) ... ok
+test_private (test_guest.GuestTests.test_private) ... ok
+test_suspended (test_guest.GuestTests.test_suspended) ... ok
+test_unknown (test_guest.GuestTests.test_unknown) ... ok
+test_integrated (test_integrated.IntegratedTests.test_integrated) ... ok
+test_replay (test_integrated.IntegratedTests.test_replay) ... ok
+test_rollback (test_integrated.IntegratedTests.test_rollback) ... ok
+test_execution (test_legacy.Tests.test_execution) ... ok
+test_exhaustive_snapshots (test_legacy.Tests.test_exhaustive_snapshots) ... Snapshots: 11664
+ok
+test_invalidation (test_legacy.Tests.test_invalidation) ... ok
+test_recovery (test_legacy.Tests.test_recovery) ... ok
+test_refusal (test_legacy.Tests.test_refusal) ... ok
+test_archive (test_lifecycle.LifecycleTests.test_archive) ... ok
+test_clock (test_lifecycle.LifecycleTests.test_clock) ... ok
+test_modes (test_lifecycle.LifecycleTests.test_modes) ... ok
+test_no_vote_background (test_lifecycle.LifecycleTests.test_no_vote_background) ... ok
+test_review (test_lifecycle.LifecycleTests.test_review) ... ok
+test_review_blocks_archive (test_lifecycle.LifecycleTests.test_review_blocks_archive) ... ok
+test_review_no_retroactive_change (test_lifecycle.LifecycleTests.test_review_no_retroactive_change) ... ok
+test_view (test_lifecycle.LifecycleTests.test_view) ... ok
+test_authorization (test_mediation.Multi.test_authorization) ... ok
+test_ballots (test_mediation.Multi.test_ballots) ... Multi-option ballot configurations: 67500
+ok
+test_individual (test_mediation.Multi.test_individual) ... ok
+test_invalidation (test_mediation.Multi.test_invalidation) ... ok
+test_post_execution_link (test_mediation.Multi.test_post_execution_link) ... ok
+test_request_order (test_mediation.Multi.test_request_order) ... ok
+test_suspended_deadline (test_mediation.Multi.test_suspended_deadline) ... ok
+test_conflict_clears_previous (test_v05.V05.test_conflict_clears_previous) ... ok
+test_deadline_context (test_v05.V05.test_deadline_context) ... ok
+test_replay (test_v05.V05.test_replay) ... ok
+test_ui (test_v05.V05.test_ui) ... ok
+test_ack_not_before_answer (test_v10.ReviewRegression.test_ack_not_before_answer) ... ok
+test_atomic_reject_and_replay (test_v10.ReviewRegression.test_atomic_reject_and_replay) ... ok
+test_conflict_preserves_link_loss (test_v10.ReviewRegression.test_conflict_preserves_link_loss) ... ok
+test_conflicting_responses (test_v10.ReviewRegression.test_conflicting_responses) ... ok
+test_correction_precedes_answer (test_v10.ReviewRegression.test_correction_precedes_answer) ... ok
+test_inactive_review_visibility (test_v10.ReviewRegression.test_inactive_review_visibility) ... ok
+test_mixed_disconnect_request (test_v10.ReviewRegression.test_mixed_disconnect_request) ... ok
+test_mixed_exploration (test_v10.ReviewRegression.test_mixed_exploration) ... Mixed lifecycle states, edges: 778 8140
+ok
+test_no_feasible_ui (test_v10.ReviewRegression.test_no_feasible_ui) ... ok
+test_response_blocked_by_disconnect (test_v10.ReviewRegression.test_response_blocked_by_disconnect) ... ok
+test_bounded_request_exploration (test_v11.V11Tests.test_bounded_request_exploration) ... Request/priority states, edges: 1100 11330
+ok
+test_change_idle (test_v11.V11Tests.test_change_idle) ... ok
+test_closure_provenance (test_v11.V11Tests.test_closure_provenance) ... ok
+test_correction_resolved_after_withdrawal (test_v11.V11Tests.test_correction_resolved_after_withdrawal) ... ok
+test_guest_request_does_not_modify_options (test_v11.V11Tests.test_guest_request_does_not_modify_options) ... ok
+test_incompatible_requests (test_v11.V11Tests.test_incompatible_requests) ... ok
+test_recover_idle_context (test_v11.V11Tests.test_recover_idle_context) ... ok
+test_refusal_abstention_silence (test_v11.V11Tests.test_refusal_abstention_silence) ... ok
+test_request_during_context_conflict (test_v11.V11Tests.test_request_during_context_conflict) ... ok
+test_request_response_replay (test_v11.V11Tests.test_request_response_replay) ... ok
+test_unknown_invalidates_consent (test_v11.V11Tests.test_unknown_invalidates_consent) ... ok
+test_urgent_idle (test_v11.V11Tests.test_urgent_idle) ... ok
+test_urgent_terminal (test_v11.V11Tests.test_urgent_terminal) ... ok
+test_agreement_policy_with_refusal (test_v13.V13Tests.test_agreement_policy_with_refusal) ... Agreement policy with explicit refusal, configurations: 139968
+ok
+test_no_reopen_with_pending_correction (test_v13.V13Tests.test_no_reopen_with_pending_correction) ... ok
+test_no_reopen_without_link (test_v13.V13Tests.test_no_reopen_without_link) ... ok
+test_random_traces (test_v13.V13Tests.test_random_traces) ... Random traces, transitions, distinct states: 20000 6352
+ok
+test_supervisor_selection (test_v13.V13Tests.test_supervisor_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 73 tests in 12.175s
+
+OK

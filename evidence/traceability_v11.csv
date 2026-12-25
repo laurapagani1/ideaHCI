@@ -1,0 +1,15 @@
+requirement,formative_episode,reference_implementation,verification,scope_limit
+R1 Background consultation,1 6,lifecycle.Session.mode,test_lifecycle.test_modes;test_v11.test_closure_provenance,No push notification
+R2 Legible contextual changes,2 11 15,lifecycle.Session.mode;session_demo.page,test_v11.test_urgent_idle;test_v11.test_urgent_terminal,No real safety alert or next-update scheduler
+R3 Authorized confirmed choice,3 8,mediation.step;lifecycle.Session.mode,test_v10.test_no_feasible_ui;test_integrated.verify,One hospitality ballot; no separate individual consent contract
+R4 Invalidation,7 12 15,mediation.suspend;arbitration.batch,test_v11.test_unknown_invalidates_consent;test_v10.test_correction_precedes_answer,No domain verification of sensitive facts
+R5 Outcome closure,4 5,mediation.step;guest.guest_page,test_v11.test_closure_provenance;test_v11.test_refusal_abstention_silence,Event-driven close; no real deadline
+R6 Guest initiation,9 10 14,lifecycle.advance,test_v11.test_change_idle;test_v11.test_incompatible_requests;test_v11.test_guest_request_does_not_modify_options,Supervisor assesses candidates; no automated mediation
+R7 Archive,6,lifecycle.advance,test_lifecycle.test_archive;test_v11.test_closure_provenance,Session cannot start a second terminal ballot
+P1 Urgent priority,11,arbitration.batch;mediation.step,test_v11.test_urgent_idle;test_v11.test_urgent_terminal;test_v11.test_request_during_context_conflict,Synthetic priority only
+P2 Invalidating context before close,7,arbitration.batch,test_v11.test_unknown_invalidates_consent,Trusted bounded windows
+P3 Fixed aspect then choice,3,lifecycle.advance;mediation.step,illustrative_trace.py,Explicit reopening but no notification acknowledgement gate
+Review after execution,13,lifecycle.advance;session_store.SessionStore,test_lifecycle.test_review_no_retroactive_change;test_v10.test_atomic_reject_and_replay,No guaranteed service or remedy
+Case visibility,9 13 14,lifecycle.Session.mode;session_demo.page,test_v11.test_request_response_replay;test_v10.test_inactive_review_visibility,Role separated synthetic view; no authentication
+Context recovery after withdrawal,12 15,mediation.step;lifecycle.advance,test_v11.test_correction_resolved_after_withdrawal;test_v11.test_recover_idle_context,No physical rollback
+Persistence,13 14,session_store.SessionStore,test_integrated.test_replay;test_v11.test_request_response_replay,Same-version local replay; not tamper-proof
