@@ -34,7 +34,7 @@ A full log is in `results/results_v13.txt`.
 python session_demo.py --port 8767 --db session.sqlite
 ```
 
-Open http://127.0.0.1:8767/guest?actor=g1 for a guest (g1 to g4) and http://127.0.0.1:8767/console for the supervisor. The interface is in Italian. Use a new database file for each episode.
+Open http://127.0.0.1:8767/guest?actor=g1 for a guest (g1 to g4) and http://127.0.0.1:8767/console for the supervisor. Use a new database file for each episode.
 
 ## Main files
 

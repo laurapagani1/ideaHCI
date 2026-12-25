@@ -1,4 +1,4 @@
-"""Reproducible synthetic hospitality trace used in Table IV."""
+"""Reproducible synthetic hospitality trace used in Table VI."""
 from lifecycle import Session,advance
 from arbitration import Event
 from engine import F

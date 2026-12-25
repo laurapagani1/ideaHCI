@@ -13,7 +13,7 @@ class ReviewRegression(unittest.TestCase):
   s=start(); es=[Event('review_request','g1','Why?'),Event('connected','supervisor',False)]
   r=advance(s,es);self.assertEqual(r,advance(s,es[::-1]));self.assertFalse(r.ballot.connected);self.assertEqual(r.ballot.status,Status.SUSPENDED);self.assertEqual(len(r.reviews),1)
  def test_inactive_review_visibility(self):
-  s=advance(Session(),[Event('review_request','g1','Why?')]);self.assertEqual(s.mode('g1'),'Legible');self.assertEqual(s.mode('g2'),'Background');self.assertNotIn('Scegli Baia A',page(s,'g1'));self.assertIn('Legible',page(s,'g1'))
+  s=advance(Session(),[Event('review_request','g1','Why?')]);self.assertEqual(s.mode('g1'),'Legible');self.assertEqual(s.mode('g2'),'Background');self.assertNotIn('Choose Bay A',page(s,'g1'));self.assertIn('Legible',page(s,'g1'))
   s=advance(s,[Event('review_response','supervisor',(1,'Answer'))]);self.assertEqual(s.mode('g1'),'Legible');self.assertIn('Answer',page(s,'g1'));self.assertEqual(advance(s,[Event('review_ack','g2',1)]),s);s=advance(s,[Event('review_ack','g1',1)]);self.assertEqual(s.mode('g1'),'Background')
  def test_response_blocked_by_disconnect(self):
   s=advance(start(),[Event('review_request','g1','Why?')]);r=advance(s,[Event('review_response','supervisor',(1,'Answer')),Event('connected','supervisor',False)]);self.assertFalse(r.reviews[0].answer);self.assertFalse(r.ballot.connected)
@@ -31,7 +31,7 @@ class ReviewRegression(unittest.TestCase):
  def test_no_feasible_ui(self):
   from dataclasses import replace
   from engine import F
-  s=start();s=replace(s,ballot=replace(s.ballot,options=tuple((k,F.NO) for k,_ in s.ballot.options)));self.assertEqual(s.mode('g1'),'Legible');self.assertNotIn('Mi astengo',page(s,'g1'))
+  s=start();s=replace(s,ballot=replace(s.ballot,options=tuple((k,F.NO) for k,_ in s.ballot.options)));self.assertEqual(s.mode('g1'),'Legible');self.assertNotIn('I abstain',page(s,'g1'))
  def test_conflict_preserves_link_loss(self):
   s=advance(start(),[Event('review_request','g1','Why?')]);es=[Event('review_response','supervisor',(1,'Answer')),Event('connected','supervisor',False),Event('connected','supervisor',True)];r=advance(s,es);self.assertEqual(r,advance(s,es[::-1]));self.assertFalse(r.ballot.connected);self.assertFalse(r.reviews[0].answer)
  def test_correction_precedes_answer(self):

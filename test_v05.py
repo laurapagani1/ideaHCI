@@ -17,4 +17,4 @@ class V05(unittest.TestCase):
         b,_=batch(Ballot(),[Event('deadline','supervisor'),Event('connected','supervisor',True)]); self.assertEqual(b.status,Status.WITHDRAWN)
     def test_ui(self):
         with tempfile.TemporaryDirectory() as d:
-            j=Journal(Path(d)/'e'); self.assertIn('Negotiable',page(j)); j.append([event_from({'kind':['vote'],'actor':['g1'],'value':['bay_a'],'revision':['0']})]); self.assertIn('Voti acquisiti: 1',page(j))
+            j=Journal(Path(d)/'e'); self.assertIn('Negotiable',page(j)); j.append([event_from({'kind':['vote'],'actor':['g1'],'value':['bay_a'],'revision':['0']})]); self.assertIn('Votes recorded: 1',page(j))

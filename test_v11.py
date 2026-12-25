@@ -35,7 +35,7 @@ class V11Tests(unittest.TestCase):
  def test_urgent_idle(self):
   s=advance(Session(),[ev('urgent',v=True)])
   for a in s.ballot.guests:self.assertEqual(s.mode(a),'Legible')
-  self.assertIn('Priorità operativa',page(s,'g1'))
+  self.assertIn('Simulated operational priority',page(s,'g1'))
   self.assertFalse(advance(s,[ev('open_episode')]).active)
  def test_urgent_terminal(self):
   s=begin()
@@ -53,7 +53,7 @@ class V11Tests(unittest.TestCase):
  def test_refusal_abstention_silence(self):
   w=[ev('vote','g1','bay_a',0),ev('vote','g2','refuse',0),ev('vote','g3','abstain',0)]
   s=advance(begin(),w);self.assertEqual(dict(s.ballot.votes),{'g1':'bay_a','g2':'refuse','g3':'abstain'})
-  self.assertIn('Rifiuto',page(s,'g2'));self.assertIn('Astensione',page(s,'g3'))
+  self.assertIn('Refusal',page(s,'g2'));self.assertIn('Abstention',page(s,'g3'))
   self.assertEqual(advance(s,[ev('close')]).ballot.selected,'port')
  def test_request_response_replay(self):
   with TemporaryDirectory() as d:
@@ -73,7 +73,7 @@ class V11Tests(unittest.TestCase):
   s=advance(begin(),[ev('vote',a,'bay_a',0) for a in begin().ballot.guests])
   s=advance(s,[ev('close')]);self.assertEqual(s.ballot.resolution_reason,'agreement')
   for k in ('execute','acknowledge_outcome','archive_episode'):s=advance(s,[ev(k)])
-  self.assertIn('Accordo raggiunto',page(s,'g1'));self.assertEqual(s.mode('g1'),'Background')
+  self.assertIn('Agreement reached',page(s,'g1'));self.assertEqual(s.mode('g1'),'Background')
   w=advance(begin(),[ev('urgent',v=True)]);w=advance(w,[ev('deadline')]);self.assertEqual(w.ballot.resolution_reason,'expired_suspension')
  def test_correction_resolved_after_withdrawal(self):
   s=advance(begin(),[ev('correction','g1')]);s=advance(s,[ev('deadline')])
